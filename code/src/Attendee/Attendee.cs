@@ -4,7 +4,6 @@ using System.IO.Compression;
 
 namespace Attendees
 {
-
     public class Attendee
     {
         public void WriteToDirectory(ZipArchiveEntry entry, string destDirectory)
@@ -15,6 +14,7 @@ namespace Attendees
         
         public bool AddAttendee(string added)
         {
+            Console.WriteLine("AddAttendee");
             if (added == "exists") {
                   return true;
             }
